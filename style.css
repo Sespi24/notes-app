@@ -1,0 +1,77 @@
+body {
+	font-family: Arial, sans-serif;
+	margin: 1em;
+}
+
+div {
+	border-bottom: 2px solid lightgray;
+	padding: 1em;
+}
+
+a, button {
+	color: black;
+	background-color: lightgray;
+	text-decoration: none;
+	border: 2px solid silver;
+	border-radius: 10%;
+	padding: 0.5em;
+	margin-top: 1em;
+}
+
+a:hover, button:hover {
+	cursor: pointer;
+}
+
+
+.container {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+}
+form {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-rows: 20px 1fr auto;
+}
+
+input[type="text"],
+select,
+textarea {
+	font-family: inherit;
+	font-size: 100%;
+    	border: 2px solid lightgray;
+	padding: 0 10px;
+	margin: 0;
+	width: 80%;
+	background: none;
+}
+
+input {
+	grid-column-start: 1;
+	grid-column-end: 3;
+	grid-row-start: 1;
+	grid-row-end: 2;
+}
+textarea {
+	grid-column-start: 1;
+	grid-column-end: 3;
+	grid-row-start: 2;
+	grid-row-end: 3;
+}
+button {
+	grid-row-start: 3;
+	grid-row-end: 4;
+}
+.save-button {
+	grid-column-start: 1;
+	grid-column-end: 2;
+}
+.back-button {
+	grid-column-start: 2;
+	grid-column-end: 3;
+}
+	
+
+
+
+
